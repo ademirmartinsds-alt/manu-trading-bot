@@ -1,7 +1,32 @@
 {
   "mode": "PAPER_ONLY",
-  "cash_brl": 42.6514,
-  "positions": {},
+  "cash_brl": 2.6514,
+  "positions": {
+    "FETUSDT": {
+      "entry_usdt": 0.081,
+      "qty": 21.743196978787985,
+      "cost_brl": 10,
+      "opened_at": "2026-12-22T20:54:04.970052+00:00"
+    },
+    "VIRTUALUSDT": {
+      "entry_usdt": 0.2909,
+      "qty": 6.054310605987718,
+      "cost_brl": 10,
+      "opened_at": "2026-12-22T20:54:04.970052+00:00"
+    },
+    "RENDERUSDT": {
+      "entry_usdt": 1.016,
+      "qty": 1.7334635386632156,
+      "cost_brl": 10,
+      "opened_at": "2026-12-22T20:54:04.970052+00:00"
+    },
+    "TAOUSDT": {
+      "entry_usdt": 168.7,
+      "qty": 0.010439827832138869,
+      "cost_brl": 10,
+      "opened_at": "2026-12-22T20:54:04.970052+00:00"
+    }
+  },
   "trades": [
     {
       "at": "2026-11-24T17:45:00.967636+00:00",
@@ -50,38 +75,70 @@
       "price_usdt": 1.022,
       "pnl_brl": -2.37444,
       "reason": "STOP"
+    },
+    {
+      "at": "2026-12-22T20:54:04.970052+00:00",
+      "symbol": "FETUSDT",
+      "side": "BUY",
+      "price_usdt": 0.081,
+      "pnl_brl": 0,
+      "reason": "SMA_ENTRY"
+    },
+    {
+      "at": "2026-12-22T20:54:04.970052+00:00",
+      "symbol": "VIRTUALUSDT",
+      "side": "BUY",
+      "price_usdt": 0.2909,
+      "pnl_brl": 0,
+      "reason": "SMA_ENTRY"
+    },
+    {
+      "at": "2026-12-22T20:54:04.970052+00:00",
+      "symbol": "RENDERUSDT",
+      "side": "BUY",
+      "price_usdt": 1.016,
+      "pnl_brl": 0,
+      "reason": "SMA_ENTRY"
+    },
+    {
+      "at": "2026-12-22T20:54:04.970052+00:00",
+      "symbol": "TAOUSDT",
+      "side": "BUY",
+      "price_usdt": 168.7,
+      "pnl_brl": 0,
+      "reason": "SMA_ENTRY"
     }
   ],
   "last_candles": {
-    "FETUSDT": 1797741000000,
-    "VIRTUALUSDT": 1797741000000,
-    "RENDERUSDT": 1797741000000,
-    "TAOUSDT": 1797741000000,
-    "ARKMUSDT": 1797741000000
+    "FETUSDT": 1797971400000,
+    "VIRTUALUSDT": 1797971400000,
+    "RENDERUSDT": 1797971400000,
+    "TAOUSDT": 1797971400000,
+    "ARKMUSDT": 1797971400000
   },
-  "updated_at": "2026-12-20T04:48:35.064922+00:00",
+  "updated_at": "2026-12-22T20:54:04.970052+00:00",
   "quotes": {
     "FETUSDT": {
-      "price_usdt": 0.0846,
-      "closed_candle_ms": 1797741000000
+      "price_usdt": 0.081,
+      "closed_candle_ms": 1797971400000
     },
     "VIRTUALUSDT": {
-      "price_usdt": 0.3176,
-      "closed_candle_ms": 1797741000000
+      "price_usdt": 0.2909,
+      "closed_candle_ms": 1797971400000
     },
     "RENDERUSDT": {
-      "price_usdt": 1.078,
-      "closed_candle_ms": 1797741000000
+      "price_usdt": 1.016,
+      "closed_candle_ms": 1797971400000
     },
     "TAOUSDT": {
-      "price_usdt": 174.4,
-      "closed_candle_ms": 1797741000000
+      "price_usdt": 168.7,
+      "closed_candle_ms": 1797971400000
     },
     "ARKMUSDT": {
-      "price_usdt": 0.061,
-      "closed_candle_ms": 1797741000000
+      "price_usdt": 0.0574,
+      "closed_candle_ms": 1797971400000
     }
   },
   "status": "ok",
-  "equity_brl": 42.6514
+  "equity_brl": 42.49164
 }
